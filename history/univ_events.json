@@ -2151,5 +2151,45 @@
     ],
     "groups": [],
     "formations": []
+  },
+  {
+    "day": "Lundi",
+    "date": "30/11/2026",
+    "start": "09:00",
+    "end": "12:00",
+    "title": "CHANTIER ECOLE - ESGT",
+    "salle": "ESGT",
+    "enseignant": "non renseigné",
+    "maj": "30-11-2026 22:02:53",
+    "endDate": "2026-11-30",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d36343930352d312d30",
+    "session_id": "",
+    "raw_title": "CHANTIER ECOLE - ESGT",
+    "promotions": [
+      "MOSAE 1"
+    ],
+    "groups": [],
+    "formations": []
+  },
+  {
+    "day": "Lundi",
+    "date": "30/11/2026",
+    "start": "14:00",
+    "end": "18:00",
+    "title": "CHANTIER ECOLE - ESGT",
+    "salle": "ESGT",
+    "enseignant": "non renseigné",
+    "maj": "30-11-2026 22:02:53",
+    "endDate": "2026-11-30",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d36343930352d332d30",
+    "session_id": "",
+    "raw_title": "CHANTIER ECOLE - ESGT",
+    "promotions": [
+      "MOSAE 1"
+    ],
+    "groups": [],
+    "formations": []
   }
 ]
