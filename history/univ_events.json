@@ -2191,5 +2191,47 @@
     ],
     "groups": [],
     "formations": []
+  },
+  {
+    "day": "Mardi",
+    "date": "01/12/2026",
+    "start": "13:30",
+    "end": "15:30",
+    "title": "CM Concevoir un observatoire de Territoires",
+    "salle": "S 15- ICC",
+    "enseignant": "CHARPENTIER STANISLAS",
+    "maj": "01-12-2026 11:32:22",
+    "endDate": "2026-12-01",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d32323030312d302d30",
+    "session_id": "",
+    "raw_title": "CM Concevoir un observatoire de Territoires",
+    "promotions": [
+      "M1 URBANISTIC",
+      "MOSAE 1"
+    ],
+    "groups": [],
+    "formations": []
+  },
+  {
+    "day": "Mardi",
+    "date": "01/12/2026",
+    "start": "15:30",
+    "end": "17:00",
+    "title": "TD Concevoir un observatoire de Territoires S.C.",
+    "salle": "S 15- ICC",
+    "enseignant": "CHARPENTIER STANISLAS",
+    "maj": "01-12-2026 11:32:22",
+    "endDate": "2026-12-01",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d32323030332d302d30",
+    "session_id": "",
+    "raw_title": "TD Concevoir un observatoire de Territoires S.C.",
+    "promotions": [
+      "M1 URBANISTIC",
+      "MOSAE 1"
+    ],
+    "groups": [],
+    "formations": []
   }
 ]
