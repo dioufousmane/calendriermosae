@@ -2233,5 +2233,45 @@
     ],
     "groups": [],
     "formations": []
+  },
+  {
+    "day": "Mercredi",
+    "date": "02/12/2026",
+    "start": "08:30",
+    "end": "12:45",
+    "title": "1TOPOGRAPHIE - TD",
+    "salle": "Salle ESGT",
+    "enseignant": "non renseigné",
+    "maj": "02-12-2026 11:32:30",
+    "endDate": "2026-12-02",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d33383739352d322d30",
+    "session_id": "",
+    "raw_title": "1TOPOGRAPHIE - TD",
+    "promotions": [
+      "MOSAE 1"
+    ],
+    "groups": [],
+    "formations": []
+  },
+  {
+    "day": "Mercredi",
+    "date": "02/12/2026",
+    "start": "14:00",
+    "end": "16:00",
+    "title": "TD LANGUE",
+    "salle": "RONSARD (169pl)",
+    "enseignant": "GOURRI ABDRAHIM",
+    "maj": "02-12-2026 11:32:30",
+    "endDate": "2026-12-02",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d313533342d302d30",
+    "session_id": "",
+    "raw_title": "1TD LANGUE",
+    "promotions": [
+      "MOSAE 1"
+    ],
+    "groups": [],
+    "formations": []
   }
 ]
