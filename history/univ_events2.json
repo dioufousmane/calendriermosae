@@ -1957,5 +1957,68 @@
     ],
     "groups": [],
     "formations": []
+  },
+  {
+    "day": "Jeudi",
+    "date": "03/12/2026",
+    "start": "08:00",
+    "end": "20:00",
+    "title": "1Banalisé Altern. / Projets tutorés/ Stage annualisé",
+    "salle": "non renseignée",
+    "enseignant": "non renseigné",
+    "maj": "03-12-2026 15:51:18",
+    "endDate": "2026-12-03",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d373133342d382d30",
+    "session_id": "",
+    "raw_title": "1Banalisé  Altern. / Projets tutorés/ Stage annualisé",
+    "promotions": [
+      "M2 VILLE ET ENVIRONNEMENT URBAIN",
+      "MOSAE 2"
+    ],
+    "groups": [],
+    "formations": []
+  },
+  {
+    "day": "Jeudi",
+    "date": "03/12/2026",
+    "start": "08:30",
+    "end": "13:30",
+    "title": "1Banalisé Altern. / Projets tutorés/ Stage annualisé",
+    "salle": "RACAN (47pl) M2 MIDEC",
+    "enseignant": "non renseigné",
+    "maj": "03-12-2026 15:51:18",
+    "endDate": "2026-12-03",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d36313633382d302d38",
+    "session_id": "",
+    "raw_title": "1Banalisé Altern. / Projets tutorés/ Stage annualisé",
+    "promotions": [
+      "M2 VILLE ET ENVIRONNEMENT URBAIN",
+      "MOSAE 2"
+    ],
+    "groups": [],
+    "formations": []
+  },
+  {
+    "day": "Jeudi",
+    "date": "03/12/2026",
+    "start": "13:45",
+    "end": "18:45",
+    "title": "1Banalisé Altern. / Projets tutorés/ Stage annualisé",
+    "salle": "RACAN (47pl) M2 MIDEC",
+    "enseignant": "non renseigné",
+    "maj": "03-12-2026 15:51:18",
+    "endDate": "2026-12-03",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d36313633382d302d39",
+    "session_id": "",
+    "raw_title": "1Banalisé Altern. / Projets tutorés/ Stage annualisé",
+    "promotions": [
+      "M2 VILLE ET ENVIRONNEMENT URBAIN",
+      "MOSAE 2"
+    ],
+    "groups": [],
+    "formations": []
   }
 ]
