@@ -2313,5 +2313,45 @@
     ],
     "groups": [],
     "formations": []
+  },
+  {
+    "day": "Vendredi",
+    "date": "04/12/2026",
+    "start": "08:30",
+    "end": "12:45",
+    "title": "BIM/CIM",
+    "salle": "Salle ESGT",
+    "enseignant": "non renseigné",
+    "maj": "04-12-2026 19:51:58",
+    "endDate": "2026-12-04",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d36333735302d302d30",
+    "session_id": "",
+    "raw_title": "BIM/CIM",
+    "promotions": [
+      "MOSAE 1"
+    ],
+    "groups": [],
+    "formations": []
+  },
+  {
+    "day": "Vendredi",
+    "date": "04/12/2026",
+    "start": "13:45",
+    "end": "16:30",
+    "title": "CHANTIER ECOLE - ESGT",
+    "salle": "ESGT",
+    "enseignant": "non renseigné",
+    "maj": "04-12-2026 19:51:58",
+    "endDate": "2026-12-04",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d36323536322d312d30",
+    "session_id": "",
+    "raw_title": "CHANTIER ECOLE - ESGT",
+    "promotions": [
+      "MOSAE 1"
+    ],
+    "groups": [],
+    "formations": []
   }
 ]

@@ -2020,5 +2020,26 @@
     ],
     "groups": [],
     "formations": []
+  },
+  {
+    "day": "Vendredi",
+    "date": "04/12/2026",
+    "start": "08:00",
+    "end": "20:00",
+    "title": "1Banalisé Altern. / Projets tutorés/ Stage annualisé",
+    "salle": "non renseignée",
+    "enseignant": "non renseigné",
+    "maj": "04-12-2026 19:51:59",
+    "endDate": "2026-12-04",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d373133342d392d30",
+    "session_id": "",
+    "raw_title": "1Banalisé  Altern. / Projets tutorés/ Stage annualisé",
+    "promotions": [
+      "M2 VILLE ET ENVIRONNEMENT URBAIN",
+      "MOSAE 2"
+    ],
+    "groups": [],
+    "formations": []
   }
 ]
