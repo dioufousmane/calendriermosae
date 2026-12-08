@@ -2041,5 +2041,65 @@
     ],
     "groups": [],
     "formations": []
+  },
+  {
+    "day": "Lundi",
+    "date": "07/12/2026",
+    "start": "09:00",
+    "end": "11:00",
+    "title": "TD Acteurs, Enjeux et Politiques",
+    "salle": "E214/215 (37pl)",
+    "enseignant": "POTTIER MAXIME",
+    "maj": "07-12-2026 15:56:30",
+    "endDate": "2026-12-07",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d31383534322d302d30",
+    "session_id": "",
+    "raw_title": "TD Acteurs, Enjeux et Politiques",
+    "promotions": [
+      "MOSAE 2"
+    ],
+    "groups": [],
+    "formations": []
+  },
+  {
+    "day": "Lundi",
+    "date": "07/12/2026",
+    "start": "11:00",
+    "end": "12:00",
+    "title": "TD Acteurs, Enjeux et Politiques",
+    "salle": "E214/215 (37pl)",
+    "enseignant": "POTTIER MAXIME",
+    "maj": "07-12-2026 15:56:30",
+    "endDate": "2026-12-07",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d31383535302d302d30",
+    "session_id": "",
+    "raw_title": "TD Acteurs, Enjeux et Politiques",
+    "promotions": [
+      "MOSAE 2"
+    ],
+    "groups": [],
+    "formations": []
+  },
+  {
+    "day": "Lundi",
+    "date": "07/12/2026",
+    "start": "14:00",
+    "end": "17:00",
+    "title": "CHANTIER ECOLE - ESGT",
+    "salle": "non renseignée",
+    "enseignant": "non renseigné",
+    "maj": "07-12-2026 15:56:30",
+    "endDate": "2026-12-07",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d31303739352d362d30",
+    "session_id": "",
+    "raw_title": "CHANTIER ECOLE - ESGT",
+    "promotions": [
+      "MOSAE 2"
+    ],
+    "groups": [],
+    "formations": []
   }
 ]

@@ -2353,5 +2353,45 @@
     ],
     "groups": [],
     "formations": []
+  },
+  {
+    "day": "Lundi",
+    "date": "07/12/2026",
+    "start": "08:30",
+    "end": "12:30",
+    "title": "TD LANGUE",
+    "salle": "E213 (22pl)",
+    "enseignant": "GOURRI ABDRAHIM",
+    "maj": "07-12-2026 15:56:28",
+    "endDate": "2026-12-07",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d35373036322d302d30",
+    "session_id": "",
+    "raw_title": "1TD  LANGUE",
+    "promotions": [
+      "MOSAE 1"
+    ],
+    "groups": [],
+    "formations": []
+  },
+  {
+    "day": "Lundi",
+    "date": "07/12/2026",
+    "start": "14:00",
+    "end": "18:15",
+    "title": "Analyse des Paysages et des Dynamiques Rurales - ESGT",
+    "salle": "ESGT",
+    "enseignant": "non renseigné",
+    "maj": "07-12-2026 15:56:28",
+    "endDate": "2026-12-07",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d353630312d352d30",
+    "session_id": "",
+    "raw_title": "Analyse des Paysages et des Dynamiques Rurales - ESGT",
+    "promotions": [
+      "MOSAE 1"
+    ],
+    "groups": [],
+    "formations": []
   }
 ]
