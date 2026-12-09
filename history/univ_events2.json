@@ -2101,5 +2101,45 @@
     ],
     "groups": [],
     "formations": []
+  },
+  {
+    "day": "Mardi",
+    "date": "08/12/2026",
+    "start": "09:00",
+    "end": "12:00",
+    "title": "TD Acteurs, Enjeux et Politiques",
+    "salle": "E305 (44pl)",
+    "enseignant": "DENDIEVEL JOACHIM",
+    "maj": "08-12-2026 18:57:57",
+    "endDate": "2026-12-08",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d32393631362d302d30",
+    "session_id": "",
+    "raw_title": "1TD Acteurs, Enjeux et Politiques",
+    "promotions": [
+      "MOSAE 2"
+    ],
+    "groups": [],
+    "formations": []
+  },
+  {
+    "day": "Mardi",
+    "date": "08/12/2026",
+    "start": "13:30",
+    "end": "15:30",
+    "title": "TD Anglais technique et scientifique",
+    "salle": "E214/215 (37pl)",
+    "enseignant": "GOURRI ABDRAHIM",
+    "maj": "08-12-2026 18:57:57",
+    "endDate": "2026-12-08",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d333037342d312d30",
+    "session_id": "",
+    "raw_title": "TD Anglais technique et scientifique ",
+    "promotions": [
+      "MOSAE 2"
+    ],
+    "groups": [],
+    "formations": []
   }
 ]
