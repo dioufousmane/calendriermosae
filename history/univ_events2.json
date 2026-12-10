@@ -2141,5 +2141,66 @@
     ],
     "groups": [],
     "formations": []
+  },
+  {
+    "day": "Mercredi",
+    "date": "09/12/2026",
+    "start": "08:00",
+    "end": "10:00",
+    "title": "TD Gestion de projets et de budget",
+    "salle": "P2 (58pl+VP)",
+    "enseignant": "HERMAN AUDREY",
+    "maj": "09-12-2026 18:45:22",
+    "endDate": "2026-12-09",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d32353033362d302d30",
+    "session_id": "",
+    "raw_title": "TD Gestion de projets et de budget",
+    "promotions": [
+      "M2 VILLE ET ENVIRONNEMENT URBAIN",
+      "MOSAE 2"
+    ],
+    "groups": [],
+    "formations": []
+  },
+  {
+    "day": "Mercredi",
+    "date": "09/12/2026",
+    "start": "10:00",
+    "end": "12:30",
+    "title": "CHANTIER ECOLE - ESGT",
+    "salle": "non renseignée",
+    "enseignant": "non renseigné",
+    "maj": "09-12-2026 18:45:22",
+    "endDate": "2026-12-09",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d31303739352d372d30",
+    "session_id": "",
+    "raw_title": "CHANTIER ECOLE - ESGT",
+    "promotions": [
+      "MOSAE 2"
+    ],
+    "groups": [],
+    "formations": []
+  },
+  {
+    "day": "Mercredi",
+    "date": "09/12/2026",
+    "start": "13:30",
+    "end": "16:30",
+    "title": "TD Acteurs, Enjeux et Politiques",
+    "salle": "E308 (44pl)",
+    "enseignant": "DENDIEVEL JOACHIM",
+    "maj": "09-12-2026 18:45:22",
+    "endDate": "2026-12-09",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d32393632302d302d30",
+    "session_id": "",
+    "raw_title": "1TD Acteurs, Enjeux et Politiques",
+    "promotions": [
+      "MOSAE 2"
+    ],
+    "groups": [],
+    "formations": []
   }
 ]
