@@ -2413,5 +2413,25 @@
     ],
     "groups": [],
     "formations": []
+  },
+  {
+    "day": "Jeudi",
+    "date": "10/12/2026",
+    "start": "09:45",
+    "end": "11:45",
+    "title": "TD LANGUE",
+    "salle": "E209 (70pl) hp",
+    "enseignant": "GOURRI ABDRAHIM",
+    "maj": "10-12-2026 08:28:03",
+    "endDate": "2026-12-10",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d32343339392d302d30",
+    "session_id": "",
+    "raw_title": "1TD LANGUE",
+    "promotions": [
+      "MOSAE 1"
+    ],
+    "groups": [],
+    "formations": []
   }
 ]
