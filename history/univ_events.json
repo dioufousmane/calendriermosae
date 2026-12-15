@@ -2473,5 +2473,26 @@
     ],
     "groups": [],
     "formations": []
+  },
+  {
+    "day": "Lundi",
+    "date": "14/12/2026",
+    "start": "09:30",
+    "end": "12:30",
+    "title": "CM Concevoir un observatoire de Territoires",
+    "salle": "E203 (42pl) hp",
+    "enseignant": "GASNIER ARNAUD",
+    "maj": "14-12-2026 07:14:28",
+    "endDate": "2026-12-14",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d35383630352d302d30",
+    "session_id": "",
+    "raw_title": "1CM Concevoir un observatoire de Territoires",
+    "promotions": [
+      "M1 URBANISTIC",
+      "MOSAE 1"
+    ],
+    "groups": [],
+    "formations": []
   }
 ]

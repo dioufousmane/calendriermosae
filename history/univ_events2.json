@@ -2222,5 +2222,45 @@
     ],
     "groups": [],
     "formations": []
+  },
+  {
+    "day": "Lundi",
+    "date": "14/12/2026",
+    "start": "09:00",
+    "end": "12:00",
+    "title": "CM Réalisation - Construction",
+    "salle": "E115 (21pl)",
+    "enseignant": "BAILLY GUILLAUME",
+    "maj": "14-12-2026 07:14:29",
+    "endDate": "2026-12-14",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d31393430312d302d30",
+    "session_id": "",
+    "raw_title": "1CM Réalisation - Construction",
+    "promotions": [
+      "MOSAE 2"
+    ],
+    "groups": [],
+    "formations": []
+  },
+  {
+    "day": "Lundi",
+    "date": "14/12/2026",
+    "start": "14:00",
+    "end": "16:00",
+    "title": "CM Construction d'un observatoire PREPARATION",
+    "salle": "E112 (17pl)",
+    "enseignant": "DIOUF OUSMANE",
+    "maj": "14-12-2026 07:14:29",
+    "endDate": "2026-12-14",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d33303833392d312d30",
+    "session_id": "",
+    "raw_title": "CM Construction d'un observatoire  PREPARATION",
+    "promotions": [
+      "MOSAE 2"
+    ],
+    "groups": [],
+    "formations": []
   }
 ]
