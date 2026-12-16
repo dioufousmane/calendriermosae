@@ -2262,5 +2262,45 @@
     ],
     "groups": [],
     "formations": []
+  },
+  {
+    "day": "Mardi",
+    "date": "15/12/2026",
+    "start": "09:00",
+    "end": "12:00",
+    "title": "CM Réalisation - Construction",
+    "salle": "E316 (25pl)",
+    "enseignant": "BAILLY GUILLAUME",
+    "maj": "15-12-2026 05:47:14",
+    "endDate": "2026-12-15",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d36373132352d302d30",
+    "session_id": "",
+    "raw_title": "11CM Réalisation - Construction",
+    "promotions": [
+      "MOSAE 2"
+    ],
+    "groups": [],
+    "formations": []
+  },
+  {
+    "day": "Mardi",
+    "date": "15/12/2026",
+    "start": "14:30",
+    "end": "16:30",
+    "title": "TD Anglais technique et scientifique",
+    "salle": "Paré (62pl)",
+    "enseignant": "GOURRI ABDRAHIM",
+    "maj": "15-12-2026 05:47:14",
+    "endDate": "2026-12-15",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d333037342d302d30",
+    "session_id": "",
+    "raw_title": "TD Anglais technique et scientifique ",
+    "promotions": [
+      "MOSAE 2"
+    ],
+    "groups": [],
+    "formations": []
   }
 ]

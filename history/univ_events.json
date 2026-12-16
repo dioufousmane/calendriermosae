@@ -2494,5 +2494,26 @@
     ],
     "groups": [],
     "formations": []
+  },
+  {
+    "day": "Mardi",
+    "date": "15/12/2026",
+    "start": "13:30",
+    "end": "15:30",
+    "title": "1Atelier CV",
+    "salle": "E201 (61pl) hp",
+    "enseignant": "non renseigné",
+    "maj": "15-12-2026 05:47:12",
+    "endDate": "2026-12-15",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d36313634382d302d30",
+    "session_id": "",
+    "raw_title": "1Atelier CV",
+    "promotions": [
+      "M1 VILLE ET ENVIRONNEMENTS URBAINS",
+      "MOSAE 1"
+    ],
+    "groups": [],
+    "formations": []
   }
 ]
