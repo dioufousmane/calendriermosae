@@ -2578,5 +2578,25 @@
     ],
     "groups": [],
     "formations": []
+  },
+  {
+    "day": "Jeudi",
+    "date": "17/12/2026",
+    "start": "10:00",
+    "end": "12:45",
+    "title": "TD SIG ET 3 D",
+    "salle": "Salle ESGT",
+    "enseignant": "non renseigné",
+    "maj": "18-12-2026 00:28:20",
+    "endDate": "2026-12-17",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d33313937372d322d30",
+    "session_id": "",
+    "raw_title": "1TD SIG ET 3 D",
+    "promotions": [
+      "MOSAE 1"
+    ],
+    "groups": [],
+    "formations": []
   }
 ]
