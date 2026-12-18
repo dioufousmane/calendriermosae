@@ -2598,5 +2598,25 @@
     ],
     "groups": [],
     "formations": []
+  },
+  {
+    "day": "Vendredi",
+    "date": "18/12/2026",
+    "start": "14:00",
+    "end": "17:00",
+    "title": "CHANTIER ECOLE - ESGT",
+    "salle": "ESGT",
+    "enseignant": "BAILLY GUILLAUME",
+    "maj": "19-12-2026 00:28:04",
+    "endDate": "2026-12-18",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d31303432392d302d30",
+    "session_id": "",
+    "raw_title": "CHANTIER ECOLE - ESGT",
+    "promotions": [
+      "MOSAE 1"
+    ],
+    "groups": [],
+    "formations": []
   }
 ]
