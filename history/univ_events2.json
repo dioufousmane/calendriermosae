@@ -2489,5 +2489,26 @@
     ],
     "groups": [],
     "formations": []
+  },
+  {
+    "day": "Mardi",
+    "date": "29/12/2026",
+    "start": "08:00",
+    "end": "20:00",
+    "title": "1Banalisé Altern. / Projets tutorés/ Stage annualisé",
+    "salle": "non renseignée",
+    "enseignant": "non renseigné",
+    "maj": "30-12-2026 00:19:19",
+    "endDate": "2026-12-29",
+    "allDay": false,
+    "uid": "ADE6070726f6a6574756e6976323032362d323032372d32303032342d322d30",
+    "session_id": "",
+    "raw_title": "1Banalisé  Altern. / Projets tutorés/ Stage annualisé",
+    "promotions": [
+      "M2 VILLE ET ENVIRONNEMENT URBAIN",
+      "MOSAE 2"
+    ],
+    "groups": [],
+    "formations": []
   }
 ]
